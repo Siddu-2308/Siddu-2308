@@ -13,6 +13,8 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+  <img src="https://img.shields.io/badge/OCaml-EC6813?style=flat-square&logo=ocaml&logoColor=white" alt="OCaml"/>
 </p>
 
 ## Featured projects
@@ -22,7 +24,7 @@
 | [![CacheX dashboard](https://raw.githubusercontent.com/Siddu-2308/CacheX/main/docs/screenshots/overview.png)](https://github.com/Siddu-2308/CacheX) | [![BookMovie catalogue](https://raw.githubusercontent.com/Siddu-2308/Movie-Booking-system/main/docs/screenshots/home.jpg)](https://github.com/Siddu-2308/Movie-Booking-system) |
 | Redis-inspired in-memory key-value database with TTL, LRU/LFU/FIFO eviction, concurrent clients, RESP and persistent recovery. | Movie ticket booking platform with transactional seat allocation, double-booking prevention, REST API and admin analytics. |
 | `C++20` · `React` · `TypeScript` · `Docker` | `C++17` · `MySQL` · `React` · `Crow` · `Docker` |
-| [Repository](https://github.com/Siddu-2308/CacheX) · [Browser demo](https://siddu-2308.github.io/CacheX/) · [Architecture](https://github.com/Siddu-2308/CacheX/blob/main/docs/ARCHITECTURE.md) | [Repository](https://github.com/Siddu-2308/Movie-Booking-system) · [Browser demo](https://siddu-2308.github.io/Movie-Booking-system/) |
+| [Repository](https://github.com/Siddu-2308/CacheX) · [Browser demo](https://siddu-2308.github.io/CacheX/) · [Architecture](https://github.com/Siddu-2308/CacheX/blob/main/docs/ARCHITECTURE.md) · [Study guide](https://github.com/Siddu-2308/CacheX/blob/main/docs/LEARNING_PATH.md) | [Repository](https://github.com/Siddu-2308/Movie-Booking-system) · [Browser demo](https://siddu-2308.github.io/Movie-Booking-system/) · [Interview guide](https://github.com/Siddu-2308/Movie-Booking-system#50-interview-questions) |
 
 | **[MiniShell](https://github.com/Siddu-2308/MiniShell)** | **[Hack Assembler](https://github.com/Siddu-2308/Hack-Assembler)** |
 | :--- | :--- |
