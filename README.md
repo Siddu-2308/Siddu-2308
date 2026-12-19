@@ -21,7 +21,7 @@
 
 | **[CacheX](https://github.com/Siddu-2308/CacheX)** | **[BookMovie](https://github.com/Siddu-2308/Movie-Booking-system)** |
 | :--- | :--- |
-| [![CacheX banner](https://raw.githubusercontent.com/Siddu-2308/CacheX/main/docs/cachex-banner.svg)](https://github.com/Siddu-2308/CacheX) | [![BookMovie banner](https://raw.githubusercontent.com/Siddu-2308/Movie-Booking-system/main/docs/bookmovie-banner.svg)](https://github.com/Siddu-2308/Movie-Booking-system) |
+| [![CacheX banner](https://raw.githubusercontent.com/Siddu-2308/CacheX/main/docs/cachex-violet-banner.svg)](https://github.com/Siddu-2308/CacheX) | [![BookMovie banner](https://raw.githubusercontent.com/Siddu-2308/Movie-Booking-system/main/docs/bookmovie-banner.svg)](https://github.com/Siddu-2308/Movie-Booking-system) |
 | Redis-inspired in-memory key-value database with TTL, LRU/LFU/FIFO eviction, concurrent clients, RESP and persistent recovery. | Movie ticket booking platform with transactional seat allocation, double-booking prevention, REST API and admin analytics. |
 | `C++20` · `React` · `TypeScript` · `Docker` | `C++17` · `MySQL` · `React` · `Crow` · `Docker` |
 | [Repository](https://github.com/Siddu-2308/CacheX) · [Browser demo](https://siddu-2308.github.io/CacheX/) · [Architecture](https://github.com/Siddu-2308/CacheX/blob/main/docs/ARCHITECTURE.md) · [Study guide](https://github.com/Siddu-2308/CacheX/blob/main/docs/LEARNING_PATH.md) | [Repository](https://github.com/Siddu-2308/Movie-Booking-system) · [Browser demo](https://siddu-2308.github.io/Movie-Booking-system/) · [Interview guide](https://github.com/Siddu-2308/Movie-Booking-system#50-interview-questions) |
